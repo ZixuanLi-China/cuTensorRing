@@ -1,1 +1,3 @@
-# cuTensorRing
+cuTensorRing
+
+Code is coming soon
